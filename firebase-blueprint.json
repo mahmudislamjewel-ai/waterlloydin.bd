@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "WaterReading": {
+      "title": "Water Quality Reading",
+      "description": "Sensor data from a water monitoring device.",
+      "type": "object",
+      "properties": {
+        "username": { "type": "string", "description": "Device or user identifier" },
+        "lat": { "type": "number", "description": "Latitude" },
+        "lon": { "type": "number", "description": "Longitude" },
+        "ph": { "type": "number", "description": "pH level" },
+        "tds": { "type": "number", "description": "Total Dissolved Solids" },
+        "turbidity": { "type": "number", "description": "Water turbidity" },
+        "temperature": { "type": "number", "description": "Water temperature" },
+        "qualityScore": { "type": "number", "description": "Calculated quality score" },
+        "visibility": { "type": "string", "enum": ["public"], "description": "Privacy level" },
+        "createdAt": { "type": "string", "description": "ISO 8601 timestamp string or Firestore timestamp" }
+      },
+      "required": ["username", "lat", "lon", "ph", "tds", "turbidity", "temperature", "qualityScore", "visibility", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/waterReadings/{readingId}": {
+      "schema": "WaterReading",
+      "description": "Collection of water quality readings"
+    }
+  }
+}

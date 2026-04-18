@@ -1,0 +1,6 @@
+{
+  "name": "WATERLLOYD Water Quality Monitoring System",
+  "description": "A comprehensive water quality monitoring dashboard visualizing real-time sensor data from ESP32 devices via Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

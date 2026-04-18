@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-anton: "Anton", sans-serif;
+  --font-display: "Arial Black", "Impact", sans-serif;
+  --font-serif: "Times New Roman", serif;
+  
+  --color-bg: #121212;
+  --color-text: #FAF9F6;
+  --color-panel: #1E1F22;
+  --color-panel-border: rgba(255, 255, 255, 0.08);
+  
+  --color-accent-blue: #00D1FF;
+  --color-accent-yellow: #FFD600;
+  --color-accent-red: #FF4B2B;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-serif);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.panel-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(250, 249, 246, 0.5);
+  margin-bottom: 12px;
+}
+
